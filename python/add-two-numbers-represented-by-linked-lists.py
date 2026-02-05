@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 #https://practice.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1/?track=DSASP-LinkedList&batchId=154
 def extractNumberFromList(linked_list):
     result = ""
